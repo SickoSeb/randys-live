@@ -1884,7 +1884,10 @@ var BELAG = {
   hollandaiseB: { z: 'Z201', g: 40, t: 'Hollandaise' },
   knoblauchkruste: { z: 'Z514', g: 12, t: 'Knoblauchkruste' }, knoblauch: { z: 'Z514', g: 10, t: 'Knoblauch' },
   american: { z: 'Z208', g: 25, t: 'American' }, sourcream: { z: 'Z207', g: 25, t: 'Sour Cream' },
-  pizzagewuerz: { z: 'Z515', g: 3, t: 'Pizzagewürz' }
+  pizzagewuerz: { z: 'Z515', g: 3, t: 'Pizzagewürz' },
+  /* Ehrenpizzen Dezember 2026 (Winterzauber), Rezeptur Produktliste Blatt Ehrenpizza */
+  rotkohl: { z: '', g: 80, t: 'Rotkohl' }, rotezwiebel: { z: 'Z503', g: 80, t: 'Rote Zwiebeln' },
+  bratentopping: { z: '', g: 80, t: 'Bratensoße-Topping' }
 };
 
 /* ---------- Karte ---------- */
@@ -3197,9 +3200,9 @@ function posZusatz(pos) {
 /* ---------- Belagfolge für die Küche (strikte Reihenfolge) ---------- */
 var BELAGFOLGE = ['tomate', 'bbq', 'hollandaise', 'tsatsiki', 'chilicheese', 'hotdog',
   'kaese', 'gouda', 'cheddar', 'schinken', 'salami', 'peperoni', 'bacon', 'wuerstchen', 'gyros',
-  'haehnchen', 'hack', 'thunfisch', 'lachs', 'champignon', 'paprika', 'zwiebel', 'ananas', 'mais',
+  'haehnchen', 'hack', 'thunfisch', 'lachs', 'champignon', 'paprika', 'zwiebel', 'rotkohl', 'rotezwiebel', 'ananas', 'mais',
   'jalapeno', 'gurke', 'brokkoli', 'spinat', 'kirschtomate', 'feta', 'parmesan', 'rucola',
-  'chilimayo', 'pesto', 'hollandaiseB', 'roestzwiebel', 'gewuerz', 'pizzagewuerz'];
+  'chilimayo', 'pesto', 'hollandaiseB', 'roestzwiebel', 'bratentopping', 'gewuerz', 'pizzagewuerz'];
 
 function belagfolgeFuer(pos) {
   var a = artikelVon(pos.artikel);
