@@ -1,0 +1,60 @@
+{
+ "version": "2026-12-23_fernwartung",
+ "hinweis": "Randys Board Lindwedel - Fassung 23.12.2026: fluessige Darstellung, fragt alle 10 Minuten direkt bei GitHub nach neuen Fassungen",
+ "dateien": [
+  {
+   "pfad": "board/core/engine.js",
+   "sha256": "1b636ff2a3d132efc65fe4fe563792be7367f71e3336b1a35bfa955cd9490932",
+   "groesse": 178988,
+   "url": "https://raw.githubusercontent.com/SickoSeb/randys-live/main/board-stand/2026-12-23_fernwartung/board/core/engine.js"
+  },
+  {
+   "pfad": "board/core/data.js",
+   "sha256": "eff71d8ef0388572859a24bb635b2a3c77f41c8449bca02a991a519c9ccef249",
+   "groesse": 13712,
+   "url": "https://raw.githubusercontent.com/SickoSeb/randys-live/main/board-stand/2026-12-23_fernwartung/board/core/data.js"
+  },
+  {
+   "pfad": "board/img/p/w1.webp",
+   "sha256": "9349a06c535f0f55075cb04196880f4e720b9bec25a604ebf638763cc46f6347",
+   "groesse": 305764,
+   "url": "https://raw.githubusercontent.com/SickoSeb/randys-live/main/board-stand/2026-12-01_winterzauber_v3/board/img/p/w1.webp"
+  },
+  {
+   "pfad": "board/img/p/w2.webp",
+   "sha256": "caf04fa8b4f114d96efa64280bfb1eb8374fb2604a0fbd95ef75b0846e3c1e92",
+   "groesse": 304452,
+   "url": "https://raw.githubusercontent.com/SickoSeb/randys-live/main/board-stand/2026-12-01_winterzauber_v3/board/img/p/w2.webp"
+  },
+  {
+   "pfad": "waechter.ps1",
+   "sha256": "bd2d35ef2287e0e858fe446bd2402bab1e12c24e6935c17c18ac52b86fd527c8",
+   "groesse": 21331,
+   "url": "https://raw.githubusercontent.com/SickoSeb/randys-live/main/board-stand/2026-12-23_fernwartung/waechter.ps1"
+  },
+  {
+   "pfad": "aktualisieren.ps1",
+   "sha256": "2b7e313dc64e9b476956a130301976dd7eee63f1203d974b7d54192a22c74ddd",
+   "groesse": 8783,
+   "url": "https://raw.githubusercontent.com/SickoSeb/randys-live/main/board-stand/2026-12-23_fernwartung/aktualisieren.ps1"
+  },
+  {
+   "pfad": "board/core/config.js",
+   "sha256": "8aa58adba0468cd9cf3c5769de93dfad99720d30d58d407cd1f9f412bc3c6d39",
+   "groesse": 664,
+   "url": "https://raw.githubusercontent.com/SickoSeb/randys-live/main/board-stand/2026-12-23_fernwartung/board/core/config.js"
+  },
+  {
+   "pfad": "board/core/style.css",
+   "sha256": "22a62d8eb8816dcba6ecf62a02aa1be14bdfd05bb0e1ab79a6ed739555cbe04c",
+   "groesse": 12836,
+   "url": "https://raw.githubusercontent.com/SickoSeb/randys-live/main/board-stand/2026-12-23_fernwartung/board/core/style.css"
+  },
+  {
+   "pfad": "schnell.vbs",
+   "sha256": "7a03378908b0a2ac449fcf2e0b893450edf91902b5f2c33d494dea034c8fcf78",
+   "groesse": 384,
+   "url": "https://raw.githubusercontent.com/SickoSeb/randys-live/main/board-stand/2026-12-23_fernwartung/schnell.vbs"
+  }
+ ]
+}
